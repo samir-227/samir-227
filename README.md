@@ -18,7 +18,8 @@ I am also the founder of **DAFFA Growth**, working on Google Ads lead generation
 ## Featured projects
 
 - **[Fast Winch — Case Study](https://github.com/samir-227/fast-winch-case-study)** — Towing and roadside assistance platform for the UAE (customer + partner apps, live on Google Play and App Store), built with Flutter, Supabase, Google Maps and FCM. Client code is private; this is the case study.
-- **[TruckTrack — Case Study](https://github.com/samir-227/trucktrack-case-study)** — Food-truck discovery and management platform (customer + merchant experiences, live on Google Play), built with Flutter, Cubit and Google Maps. Client code is private; this is the case study.
+- **[TruckTrack — Case Study](https://github.com/samir-227/trucktrack-case-study)** — Food-truck discovery, ordering and management platform (customer + merchant experiences, live on Google Play), built with Flutter, Cubit and Google Maps. Client code is private; this is the case study.
+- **[Zadi (زادي) — Case Study](https://github.com/samir-227/zadi-case-study)** — Arabic-first, offline-first Islamic daily-worship app (formerly Ramadanak, live on the App Store and Google Play) with daily tracking, points, levels, streaks, challenges and reports, built with Flutter, Cubit and Clean Architecture.
 - **[Ala Saree3](https://github.com/samir-227/Ala_Saree3)** — Flutter food and drink ordering app built with Clean Architecture (Data, Domain and Presentation layers).
 - **[Athar — Daily Gratitude](https://github.com/samir-227/daily_gratitude_app)** — Arabic-first gratitude journaling app with daily entries, streaks, insights and PDF export, built with Flutter and Clean Architecture.
 - **[Pure Harvest E-commerce](https://github.com/samir-227/Pure_Harvest_e_commerce)** — Flutter e-commerce app for fresh produce with Firebase, Cubit/BLoC state management and Stripe payments.
